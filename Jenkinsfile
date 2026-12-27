@@ -27,7 +27,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying FastAPI backend'
+                echo 'Deploying FastAPI AI Chat Backend'
 
                 withCredentials([
                     string(credentialsId: 'groq-api-key', variable: 'GROQ_API_KEY')
